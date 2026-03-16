@@ -1,0 +1,89 @@
+body{
+    background: url(1111.jpg) center center fixed;
+    align-content: center;
+    text-align:Center;
+    background-size:cover;
+    
+}
+#title{
+    background: linear-gradient(#8AC8F2,#5CB2EC);
+    background: -mox-linear-gradient(#8AC8F2,#5CB2EC);
+    background: -o-linear-gradient(#8AC8F2,#5CB2EC);
+    background: -webkit-linear-gradient(#8AC8F2,#5CB2EC);
+    background: -ms-linear-gradient(#8AC8F2,#5CB2EC);
+    padding:15px;
+    width:500px;
+    margin:10px auto;
+    font-size:4vw;
+    color:white;
+    display:flex;
+    justify-content: center;
+}
+
+#inputColor{
+   font-size:1.3rem;
+}
+#sliderink{
+    height:3px;
+    width:3px;
+    border-radius:50%;
+    background-color:black;
+    margin:0 auto;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%)
+}
+#color{
+    height:55px;
+    position:relative;
+}
+#slider{
+    margin:0 auto;
+    margin-bottom:15px;
+}
+#canvass{
+    margin:0 auto;
+    height:375px;
+    width:500px;
+    border:1px solid #5CB2EC;
+    margin-bottom:10px;
+}
+#inputContainer{
+    width:200px;
+    margin:0 auto;
+}
+#inputContainer2{
+    width:425px;
+    margin:0 auto;
+}
+.input1{
+    color:white;
+    background-color: #5CB2EC;
+    font-size:1.3em;
+    float:left;
+    width:133px;
+    margin:0 4px;
+    padding:8px 0;
+    border-radius:4px;
+    font-weight:bold;
+    cursor: pointer;
+}
+.input1:hover{
+    color:#5CB2EC;
+    background: transparent;
+}
+.input1:active{
+    color:#5CB2EC;
+    background: transparent;
+    position:relative;
+    top:4px;
+}
+#paint{
+    background-color: white;
+    cursor:crosshair;
+}
+.eraseMode{
+    background-color: red;
+    color:white;
+}
